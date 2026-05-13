@@ -1,0 +1,17 @@
+name: frost_brawl
+description: Snowball action game built with Flutter and Flame.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flame: ^1.0.0
+  flame_audio: ^2.0.0
+  shared_preferences: ^2.0.0
+
+flutter:
+  uses-material-design: true
